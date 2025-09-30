@@ -1,0 +1,6 @@
+### GET http://localhost:3000/orderDetails
+GET http://localhost:3000/orderDetails
+
+
+### GET http://localhost:3000/orderDetails/10607
+GET http://localhost:3000/orderDetails/10607
